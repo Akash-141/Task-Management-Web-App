@@ -8,16 +8,6 @@
 
 
 
-
-
-
-
-
-
-
-
-
-    
     
     // ===== FORM SWITCHING =====
     function showLoginForm() {
