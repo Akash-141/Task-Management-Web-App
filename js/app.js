@@ -9,18 +9,6 @@
         let unsubscribeFromTasks = null;
         let lastDeletedTask = null;
 
-
-
-
-
-
-
-
-
-
-
-
-
         
         
         // ===== TASK MANAGER =====
