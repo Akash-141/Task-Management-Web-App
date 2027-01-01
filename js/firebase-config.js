@@ -3,17 +3,6 @@
     'use strict';
 
 
-
-
-
-
-
-
-
-
-
-
-
     
     // Firebase configuration
     const firebaseConfig = {
